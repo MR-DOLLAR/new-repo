@@ -1,0 +1,6 @@
+{
+  "name": "Michael Smith Portfolio",
+  "description": "Michael Smith - Creative Fullstack Developer & Designer Portfolio Landing Page with HLS video, GSAP parallax, and custom micro-animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
